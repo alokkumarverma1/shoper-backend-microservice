@@ -1,23 +1,35 @@
+
 package com.shoper.product_service.dto;
 
 import lombok.Data;
+import java.util.List;
+import java.util.Map;
 
 @Data
 public class Product {
 
+    // Basic Information
     private String name;
     private String description;
     private String category;
+    private String subCategory;
     private String brand;
-    private String sku;
 
+    // Pricing
     private Double regularPrice;
     private Double salePrice;
 
+    // Inventory
     private Integer stock;
-    private String status;
 
+    // Product Details
     private Double weight;
     private String warranty;
     private String returnPolicy;
+
+    // Tags
+    private List<String> tags;
+
+    // Specifications
+    private List<ProductSpecification> specifications;
 }
