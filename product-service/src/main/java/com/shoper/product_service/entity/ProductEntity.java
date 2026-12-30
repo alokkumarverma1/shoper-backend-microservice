@@ -46,4 +46,5 @@ public class ProductEntity {
 
     @Column(length = 1000)
     private String imageUrl;
+    private String publicId;
 }
